@@ -21,9 +21,9 @@ data = {"user": {"name": "Олег", "age": 30}}
 print(f"Имя: {data['user']['name']}")
 enter(space)
 
-# 4 (получается {'id': 2} , забыл как просто 2 вывести)
+# 4
 data = {"orders": [{"id": 1}, {"id": 2}]}
-print(f"ID: {data['orders'][1]}")
+print(f"ID: {data['orders'][1]['id']}")
 enter(space)
 
 # 5
