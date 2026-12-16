@@ -45,7 +45,7 @@ print(f"Почта: {data['email']}")
 enter(space)
 
 # 8
-print(f"Комания: {data['company']['name']}")
+print(f"Компания: {data['company']['name']}")
 enter(space)
 
 # 9
